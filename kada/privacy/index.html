@@ -20,12 +20,16 @@
 <body>
   <main>
     <h1>Kada Privacy Policy</h1>
-    <p>Last updated November 27, 2026</p>
+    <p>Last updated December 2026</p>
     <p>Kada records voice notes on iPhone and Apple Watch. Recording works without an account. Cloud transcription and connected agents are optional account features. This policy explains what stays on your devices and what is sent to the Kada service.</p>
     <p><a href="#chatgpt">Using Kada with ChatGPT</a></p>
 
     <h2>Information stored on your devices</h2>
     <p>Your recordings, playback files, and recording context are saved on the device that recorded them. The iPhone and Watch keep independent recordings; audio is not transferred directly between them. Context includes time, time zone, device and battery details, recording events, and audio format. If you separately enable the relevant sources, it can also include location, movement and activity, and HealthKit readings and saved workouts. Kada reads HealthKit data but does not write to HealthKit. Location, motion, and health collection are off until you enable them.</p>
+
+    <h2>Optional on-device summaries on iPhone</h2>
+    <p>In version 1.3.0, you can choose to download a language model in Settings. Kada requests the model file from ModelScope and may retry through Hugging Face. These hosts and their delivery networks receive ordinary download information such as your IP address and the requested file. The download contains no note text, audio, account identifier, or Kada sign-in credential.</p>
+    <p>Once the model is installed and you have opened a completed Cloud transcript, the model can generate a draft on your iPhone offline. Only drafts you choose to save are kept for later. Saved summaries and the model are excluded from device backups. You can delete a saved summary in the note or remove the model in Settings. Cloud transcription and Cloud-generated summaries continue to use the services described below.</p>
 
     <h2>Information sent to Cloud</h2>
     <p>Starting with iPhone version 1.2, signing in enables automatic uploads of new recordings for transcription without a separate Cloud confirmation. Record without signing in to keep new recordings on your iPhone. New iPhone Cloud recordings include their complete saved recording context, including any optional sensor data you chose to collect, uploaded after the audio. There is no iPhone context-sharing switch. On Apple Watch, pairing and accepting the Cloud disclosure enable automatic uploads; you can decline to keep recordings on the Watch, and the next new recording asks again. Watch context sharing remains an independent choice, off by default. Recordings made before you signed in or paired upload only when you choose them. Existing recordings are not retroactively opted into context sharing, and selecting audio from an older recording does not automatically share its context.</p>
